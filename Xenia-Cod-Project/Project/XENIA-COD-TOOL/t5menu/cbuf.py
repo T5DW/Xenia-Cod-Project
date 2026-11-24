@@ -24,6 +24,8 @@ Cbuf_AddText the same way in the exe's memory and calls it with a small remote t
 Only Windows is supported for talking to a real game process.
 """
 
+# Code has Been Wrote By T5DW -Xer0
+
 from __future__ import annotations
 
 import re
